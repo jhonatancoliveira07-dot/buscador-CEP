@@ -1,0 +1,19 @@
+.oculto {
+    display: none;
+}
+
+.oculto.erro{
+    background-color: rgba(180, 8, 8, 0.568);
+    color: white;
+}
+
+.oculto.info{
+background-color: rgba(6, 6, 202, 0.700);
+color: white;
+}
+
+button:disabled{
+    background-color: rgb(20, 20, 20);
+    color: white;
+}
+
