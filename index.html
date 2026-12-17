@@ -5,21 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BuscaCep</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
 
 </head>
+
+<header>
+    
+</header>
 <body>
-<form action="">
+    <main class="conteiner">
+        <h1>BuscaCep</h1>
+    <br>
+    <article class="card">
+<form id="form-cep" action="">
     <input type="text" id="input-cep" maxlength="9" placeholder="ex: 01130010" required>
     <button type="submit" id="btn-Buscar">Buscar</button>
     <p id="mensagem"></p>
     </form>
+    
 
     <section id="resultado" class="oculto">
-        <span id="res-cep"></span>
-        <span id="res-logradouro"></span>
-        <span id="res-bairro"></span>
-        <span id="res-cidade"></span>
+        <p><strong>CEP:</strong> <span id="res-cep"></span>
+        <p><strong>Logradouro:</strong> <span id="res-logradouro"></span>
+        <p><strong>Bairro:</strong> <span id="res-bairro"></span>
+        <p><strong>Cidade/UF:</strong><span id="res-cidade"></span>
     </section>
+    </article>
+    </main>
+
+    
     
 </body>
 </html>

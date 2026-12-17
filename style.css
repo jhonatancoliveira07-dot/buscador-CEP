@@ -1,19 +1,126 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #07306c;
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 440px;
+  padding: 24px;
+  border-radius: 10px;
+  border-top: 4px solid #0f172a;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  color: #0c52f7;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+label {
+  width: 100%;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #0f172a;
+  background-color: #f8fafc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1e3a8a;
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.18);
+  background-color: #ffffff;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2d4a8e;
+  color: #f8fafc;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #2e59cf;
+}
+
+button:disabled {
+  background-color: #64748b;
+  color: #e2e8f0;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+#mensagem {
+  margin-top: 12px;
+  min-height: 20px;
+  font-size: 0.95rem;
+}
+
+.info {
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+.erro {
+  color: #dc2626;
+  font-weight: bold;
+}
+
 .oculto {
-    display: none;
+  display: none;
 }
 
-.oculto.erro{
-    background-color: rgba(180, 8, 8, 0.568);
-    color: white;
+#resultado {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #1e3a8a;
+  border-radius: 6px;
+  background-color: #f1f5f9;
 }
 
-.oculto.info{
-background-color: rgba(6, 6, 202, 0.700);
-color: white;
+#resultado p {
+  margin-bottom: 8px;
+  color: #0f172a;
 }
 
-button:disabled{
-    background-color: rgb(20, 20, 20);
-    color: white;
+#resultado p:last-child {
+  margin-bottom: 0;
 }
 
+#resultado strong {
+  color: #1e3a8a;
+}
